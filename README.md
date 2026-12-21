@@ -98,16 +98,6 @@ No additional dependencies or packages are required.
 
 ---
 
-## 🔧 Additional Improvements
-
-The following improvements were implemented beyond the reference project:
-
-- Click-to-draw functionality for improved touchpad usability.
-- Clear Grid functionality that preserves the existing grid dimensions.
-- Drawing state management when switching between painting and erasing.
-
----
-
 ## 📌 Future Improvements
 
 - Undo and redo functionality.
