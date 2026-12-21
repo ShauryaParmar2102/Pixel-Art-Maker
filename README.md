@@ -8,12 +8,6 @@ Users can adjust the width and height of the drawing grid to create artwork of d
 
 The application uses dynamic DOM manipulation to generate grid elements, manage user interactions and update individual pixel colours in real time. Drawing and erasing functionality is controlled through Boolean state management and JavaScript event listeners.
 
-This project was developed as part of my personal software development portfolio to strengthen my front-end development skills, reinforce JavaScript fundamentals and improve my independent problem-solving and debugging abilities.
-
-Throughout development, I followed a reference-based learning approach while independently attempting sections of code, resolving syntax and logic errors, testing application functionality and implementing additional improvements beyond the original reference.
-
-The project demonstrates how fundamental web development technologies can be combined to create an interactive and functional application without requiring external frameworks or libraries.
-
 ---
 
 ## 🛠️ Technologies Used
@@ -67,6 +61,10 @@ The project demonstrates how fundamental web development technologies can be com
 - Implementing features incrementally.
 - Using reference materials to support development.
 - Using Git and GitHub for version control.
+
+## 📷 Screenshot
+
+<img width="1917" height="867" alt="image" src="https://github.com/user-attachments/assets/8d8ce2c6-61d3-406e-b96c-624a9e9a3a17" />
 
 ---
 
