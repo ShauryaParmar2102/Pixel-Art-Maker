@@ -88,41 +88,57 @@ gridButton.addEventListener("click", () => {
                 }
             });
 
-            col.addEventListener(events[deviceType].move, (e) => 
-            {
-                let elementId = document.elementFromPoint(
-                    !isTouchDevice() ? e.clientX: e.touches[0].
-                    clientX, !isTouchDevice() ? e.clientY : e.touches[0].
-                    clientY
-                ).id;
-                //checker
-                checker(elementId)
-            });
-         
-            //Append Columns
-            div.appendChild(col);
-        }
-        //append grid
-        container.appendChild(div);
-    } 
+// Handle pointer movement across the grid
+col.addEventListener(events[deviceType].move, (e) => {
+
+    // Identify the grid element underneath the mouse or touch position
+    let elementId = document.elementFromPoint(
+        !isTouchDevice() ? e.clientX : e.touches[0].clientX,
+        !isTouchDevice() ? e.clientY : e.touches[0].clientY
+    ).id;
+
+    // Pass the identified element ID to the drawing function
+    checker(elementId);
 });
 
-function checker(elementId){
+// Append the newly created column to the current grid row
+div.appendChild(col);
+}
+
+// Append the completed row to the grid container
+container.appendChild(div);
+}
+});
+
+/**
+ * Updates the background colour of a grid cell based on
+ * the current drawing and erasing states.
+ *
+ * @param {string} elementId - The unique ID of the grid cell.
+ */
+function checker(elementId) {
+
+    // Retrieve all grid cells from the document
     let gridColumns = document.querySelectorAll(".gridCol");
-    //loop through all boxes
+
+    // Iterate through each grid cell
     gridColumns.forEach(element => {
-        //if id matches the colour
-        if(elementId == element.id) {
+
+        // Check whether the current cell matches the selected element ID
+        if (elementId == element.id) {
+
+            // Apply the selected colour when painting mode is active
             if (draw && !erase) {
                 element.style.backgroundColor = colorButton.value;
             }
+
+            // Reset the cell to white when eraser mode is active
             else if (draw && erase) {
                 element.style.backgroundColor = "white";
             }
         }
-     });
+    });
 }
-
 //Event listeners for clear grid and erasers//
 
 // Clear grid
