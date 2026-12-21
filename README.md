@@ -115,7 +115,3 @@ No additional dependencies or packages are required.
 ## 👨‍💻 Author
 
 Made by **Shaurya Parmar**
-
-
-[![GitHub](https://img.shields.io/badge/GitHub-ShauryaParmar2102-181717?style=for-the-badge&logo=github)](https://github.com/ShauryaParmar2102)
-
